@@ -1,0 +1,65 @@
+# AI Chat 
+## 1. Opis projektu
+
+AI Chat to prosta aplikacja desktopowa napisana w języku Python. Umożliwia użytkownikowi komunikację z modelem sztucznej inteligencji za pomocą interfejsu graficznego.
+
+Aplikacja wysyła zapytania do API Groq i wyświetla otrzymane odpowiedzi w oknie programu.
+
+## 2. Wykorzystane technologie
+
+- **Python** – główny język programowania.
+- **Tkinter** – tworzenie interfejsu graficznego.
+- **Requests** – wysyłanie zapytań HTTP do API.
+- **Python-dotenv** – odczytywanie klucza API z pliku `.env`.
+- **Groq API** – komunikacja z modelem sztucznej inteligencji.
+
+## 3. Funkcjonalności
+
+- Wprowadzanie zapytań tekstowych (promptów).
+- Wysyłanie zapytań do modelu AI.
+- Wyświetlanie odpowiedzi w oknie aplikacji.
+- Przewijanie historii wiadomości.
+- Obsługa błędów połączenia z API.
+- Możliwość wysyłania wiadomości za pomocą klawisza Enter.
+- Interfejs graficzny z ciemnym motywem.
+- Dostosowywanie interfejsu do rozmiaru okna.
+
+## 4. Instalacja
+
+1. Zainstaluj Python.
+2. Pobierz projekt.
+3. Otwórz terminal w folderze projektu.
+4. Zainstaluj wymagane biblioteki:
+
+```bash
+pip install -r requirements.txt
+```
+
+5. Utwórz plik `.env` i dodaj swój klucz API:
+
+```env
+GROQ_API_KEY=twoj_klucz_api
+```
+
+Klucz API można uzyskać na stronie https://console.groq.com/keys.
+
+## 5. Uruchomienie aplikacji
+
+Aby uruchomić program, wpisz w terminalu:
+
+```bash
+python main.py
+```
+
+Następnie wpisz wiadomość w polu tekstowym i kliknij przycisk „Send”.
+
+## 6. Zasada działania
+
+Program pobiera klucz API z pliku `.env`, a następnie odbiera wiadomość od użytkownika.
+
+Wiadomość jest wysyłana metodą POST do API Groq. Otrzymana odpowiedź jest przetwarzana w formacie JSON i wyświetlana w oknie aplikacji.
+
+## 7. Bezpieczeństwo
+
+Klucz API jest przechowywany lokalnie w pliku `.env`. Plik ten znajduje się w `.gitignore`, dlatego nie powinien być przesyłany do publicznego repozytorium GitHub.
+

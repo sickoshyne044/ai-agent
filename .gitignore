@@ -1,0 +1,8 @@
+AI_Chat/
+│
+├── main.py
+├── .env
+├── .env.example
+├── .gitignore
+├── requirements.txt
+└── README.md
