@@ -7,7 +7,7 @@ from dotenv import load_dotenv
 load_dotenv()
 API_KEY = os.getenv("GROQ_API_KEY")
 
-# Colors
+
 BG = "#111318"
 PANEL = "#191D25"
 ACCENT = "#5865F2"
@@ -67,19 +67,19 @@ def send_message(event=None):
         entry.focus_set()
 
 
-# Main window
+
 window = tk.Tk()
 window.title("AI Chat")
 window.geometry("700x550")
 window.minsize(450, 350)
 window.configure(bg=BG)
 
-# Layout
+
 window.grid_columnconfigure(0, weight=1)
 window.grid_rowconfigure(1, weight=1)
 window.grid_rowconfigure(2, weight=0)
 
-# Header
+
 header = tk.Frame(window, bg=PANEL, height=65)
 header.grid(row=0, column=0, sticky="ew")
 header.grid_propagate(False)
@@ -102,7 +102,7 @@ status = tk.Label(
 )
 status.pack(side=tk.RIGHT, padx=25)
 
-# Chat area
+
 chat_frame = tk.Frame(window, bg=BG)
 chat_frame.grid(
     row=1,
@@ -133,7 +133,7 @@ chat.config(state=tk.DISABLED)
 
 add_message("AI: Hello! How can I help you today?\n\n")
 
-# Bottom input panel
+
 bottom = tk.Frame(
     window,
     bg=PANEL,
